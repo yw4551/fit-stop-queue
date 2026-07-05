@@ -36,7 +36,7 @@ The report includes the following details:
 ```text
 pit-stop-queue/
 ├── data-helper.js
-├── helper.js
+├── system-helper.js
 ├── main.js
 ├── README.md
 ├── package.json
